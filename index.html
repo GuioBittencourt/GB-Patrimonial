@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,19 +9,22 @@
 <body>
 <x-dc>
 <helmet>
+  <title>GB Patrimonial — Crédito inteligente. Patrimônio estratégico.</title>
+  <meta name="description" content="A GB Patrimonial analisa o seu cenário financeiro e patrimonial para estruturar soluções de crédito e construção de patrimônio: aquisição de imóveis, crédito estratégico, Home Equity e expansão patrimonial.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    body { margin: 0; background: #0D0D0D; font-family: 'Montserrat', sans-serif; }
+    body { margin: 0; background: #122B23; font-family: 'Montserrat', sans-serif; }
     * { box-sizing: border-box; }
-    a { color: #E8C255; }
-    a:hover { color: #FFE599; }
+    a { color: #C9A84C; }
+    a:hover { color: #E8C255; }
+    h1, h2, h3, .serif { font-family: 'Fraunces', Georgia, serif; }
 
     /* Dourado metálico — gradiente real */
     .btn-gold {
       background: linear-gradient(135deg, #F5D675 0%, #C9A84C 40%, #A07830 70%, #C9A84C 100%);
-      color: #0D0D0D;
+      color: #122B23;
       font-weight: 800;
       text-decoration: none;
       border-radius: 999px;
@@ -44,7 +47,7 @@
     /* Botão outline metálico */
     .btn-outline {
       background: transparent;
-      border: 2px solid #E8C255;
+      border: 2px solid #C9A84C;
       color: #E8C255;
       font-weight: 700;
       text-decoration: none;
@@ -60,14 +63,14 @@
     }
     .btn-outline:hover {
       background: linear-gradient(135deg, #F5D675 0%, #C9A84C 50%, #A07830 100%);
-      color: #0D0D0D;
+      color: #122B23;
       box-shadow: 0 4px 24px rgba(201,168,76,0.4);
     }
 
-    /* Card de produto com brilho */
+    /* Card escuro */
     .product-card {
-      background: linear-gradient(160deg, #161616 0%, #0D0D0D 100%);
-      border: 1px solid rgba(232,194,85,0.4);
+      background: linear-gradient(160deg, #1C1C1C 0%, #122B23 100%);
+      border: 1px solid rgba(201,168,76,0.4);
       border-radius: 14px;
       padding: 28px;
       display: flex;
@@ -81,10 +84,34 @@
       transform: translateY(-2px);
     }
 
+    /* Card claro (seções off-white) */
+    .solution-card {
+      background: #FFFFFF;
+      border: 1px solid rgba(18,43,35,0.1);
+      border-top: 3px solid #C9A84C;
+      border-radius: 14px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 2px 20px rgba(18,43,35,0.08);
+      transition: box-shadow 0.2s ease, transform 0.2s ease;
+    }
+    .solution-card:hover {
+      box-shadow: 0 8px 32px rgba(18,43,35,0.14);
+      transform: translateY(-2px);
+    }
+
     /* Seção verde com profundidade */
     .section-green {
-      background: linear-gradient(160deg, #2D4A3E 0%, #1A2E28 60%, #0F1F1A 100%);
+      background: linear-gradient(160deg, #1E3D31 0%, #122B23 60%, #0C1F19 100%);
       box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), inset 0 -1px 0 rgba(0,0,0,0.3);
+    }
+
+    /* Seção off-white */
+    .section-light {
+      background: #F5F0E8;
+      color: #1C1C1C;
     }
 
     /* Números de destaque metálicos */
@@ -93,15 +120,15 @@
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
-      font-weight: 800;
+      font-weight: 700;
       font-size: clamp(1.8rem,5vw,2.5rem);
     }
 
     /* Placeholder de foto */
     .photo-placeholder {
-      border: 1px solid rgba(232,194,85,0.35);
+      border: 1px solid rgba(201,168,76,0.35);
       border-radius: 12px;
-      background: linear-gradient(135deg, #1A2E28 0%, #0D0D0D 100%);
+      background: linear-gradient(135deg, #1E3D31 0%, #122B23 100%);
       box-shadow: 0 4px 32px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.03) inset;
       display: flex;
       align-items: center;
@@ -138,108 +165,173 @@
       background: linear-gradient(90deg, transparent, #C9A84C, transparent);
       margin: 4px 0;
     }
+
+    /* Rótulo de seção */
+    .eyebrow {
+      margin: 0;
+      color: #C9A84C;
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
   </style>
 </helmet>
 
-<div style="background:#0D0D0D; color:#F5F0E8; width:100%; overflow-x:hidden;">
+<div style="background:#122B23; color:#F5F0E8; width:100%; overflow-x:hidden;">
 
   <a href="{{ waFloat }}" target="_blank" rel="noopener" data-comment-anchor="floating-whatsapp"
-     style="position:fixed; bottom:20px; right:20px; z-index:999; display:flex; align-items:center; gap:8px; background:#C9A84C; color:#0D0D0D; font-weight:700; font-size:0.95rem; padding:14px 22px; border-radius:999px; text-decoration:none; box-shadow:0 10px 30px rgba(0,0,0,0.5); transition:transform 0.2s ease, filter 0.2s ease;"
+     style="position:fixed; bottom:20px; right:20px; z-index:999; display:flex; align-items:center; gap:8px; background:#C9A84C; color:#122B23; font-weight:700; font-size:0.95rem; padding:14px 22px; border-radius:999px; text-decoration:none; box-shadow:0 10px 30px rgba(0,0,0,0.5); transition:transform 0.2s ease, filter 0.2s ease;"
      style-hover="transform:translateY(-2px) scale(1.03); filter:brightness(1.08);">
-    <span style="font-size:1.2rem; line-height:1;">💬</span>
+    <span style="line-height:0;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#122B23" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg></span>
     <span>Falar agora</span>
   </a>
 
-  <section data-comment-anchor="hero" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; padding:64px 24px 56px; max-width:960px; margin:0 auto; display:flex; flex-direction:column; align-items:center; text-align:center; gap:24px;">
-    <div style="width:min(200px,55vw); aspect-ratio:1/1; border-radius:50%; overflow:hidden; border:2px solid #C9A84C; box-shadow: 0 0 32px rgba(201,168,76,0.3), 0 0 64px rgba(201,168,76,0.1); background:linear-gradient(135deg,#1A2E28,#0D0D0D); display:flex; align-items:center; justify-content:center;">
+  <!-- 1. APRESENTAÇÃO -->
+  <section data-comment-anchor="hero" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; padding:0; position:relative; overflow:hidden;">
+    <div style="position:absolute; inset:-24px; background:url(./foto-workshop.jpg) center/cover no-repeat; filter:blur(18px) brightness(0.32) saturate(0.9);"></div>
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(18,43,35,0.55) 0%, rgba(18,43,35,0.25) 50%, rgba(18,43,35,0.85) 100%);"></div>
+    <div style="position:relative; z-index:1; padding:72px 24px 64px; max-width:960px; margin:0 auto; display:flex; flex-direction:column; align-items:center; text-align:center; gap:24px;">
+    <p class="eyebrow">GB Patrimonial</p>
+    <div style="width:min(200px,55vw); aspect-ratio:1/1; border-radius:50%; overflow:hidden; border:2px solid #C9A84C; box-shadow: 0 0 32px rgba(201,168,76,0.3), 0 0 64px rgba(201,168,76,0.1); background:linear-gradient(135deg,#1E3D31,#122B23); display:flex; align-items:center; justify-content:center;">
       <img src="./foto-perfil.jpeg" alt="Guilherme Bittencourt" style="width:100%; height:100%; object-fit:cover;">
     </div>
-    <h1 style="margin:0; background:linear-gradient(135deg,#F5D675 0%,#C9A84C 50%,#A07830 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; font-weight:800; font-size:clamp(2.4rem,8vw,4.2rem); line-height:1.05; letter-spacing:-0.02em;">Estratégia, não sorte.</h1>
-    <p style="margin:0; color:#F5F0E8; font-size:clamp(1.05rem,3vw,1.3rem); opacity:0.9; max-width:560px;">Do controle financeiro à construção de patrimônio real — pra você e pra sua empresa.</p>
+    <h1 style="margin:0; background:linear-gradient(135deg,#F5D675 0%,#C9A84C 50%,#A07830 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; font-weight:600; font-size:clamp(2.4rem,8vw,4rem); line-height:1.08; letter-spacing:-0.01em;">Crédito inteligente.<br>Patrimônio estratégico.</h1>
+    <p style="margin:0; color:#F5F0E8; font-size:clamp(1.05rem,3vw,1.3rem); opacity:0.9; max-width:600px; line-height:1.6;">A GB Patrimonial analisa o seu cenário financeiro e patrimonial para estruturar soluções de crédito e construção de patrimônio — sem vender produto por produto.</p>
     <div style="display:flex; flex-wrap:wrap; gap:16px; justify-content:center; width:100%; margin-top:8px;">
-      <a href="{{ waHero1 }}" target="_blank" rel="noopener" class="btn-gold">Quero investir em imóvel →</a>
-      <a href="{{ waHero2 }}" target="_blank" rel="noopener" class="btn-outline">Preciso de sistema pra minha empresa →</a>
+      <a href="{{ waAnalysis }}" target="_blank" rel="noopener" class="btn-gold">Quero uma análise inicial →</a>
+      <a href="#solucoes" class="btn-outline">Conhecer as soluções</a>
+    </div>
     </div>
   </section>
 
-  <!-- SEÇÃO SOBRE MIM -->
-  <section data-comment-anchor="about" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; background:linear-gradient(160deg,#111 0%,#0D0D0D 100%); padding:64px 24px; display:flex; justify-content:center; border-top:1px solid rgba(201,168,76,0.12);">
+  <!-- O PROBLEMA QUE A GB RESOLVE -->
+  <section data-comment-anchor="problem" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; padding:72px 24px; display:flex; justify-content:center;" class="section-light">
     <div style="max-width:760px; width:100%; display:flex; flex-direction:column; gap:20px; align-items:flex-start;">
       <div class="gold-divider"></div>
-      <h2 style="margin:0; color:#F5F0E8; font-weight:700; font-size:clamp(1.1rem,3vw,1.3rem); letter-spacing:0.04em; text-transform:uppercase; opacity:0.6;">Quem está por trás</h2>
-      <p style="margin:0; color:#F5F0E8; font-size:clamp(1.05rem,2.5vw,1.2rem); line-height:1.7; opacity:0.92;">Meu nome é <strong style="color:#E8C255;">Guilherme Bittencourt</strong>. Sou estrategista financeiro e desenvolvedor de sistemas — construí três aplicativos do zero sem formação técnica formal, selecionado para o programa <strong style="color:#E8C255;">Nexus/PIT de Inovação Tecnológica de SJC</strong>, e há mais de 5 anos ajudo pessoas e empresas a organizarem e multiplicarem seu patrimônio.</p>
-      <p style="margin:0; color:#F5F0E8; font-size:clamp(1.05rem,2.5vw,1.2rem); line-height:1.7; opacity:0.85;">Já tenho mais de <strong style="color:#E8C255;">1.800 clientes em 20 países</strong>. Já palestrei em diversos lugares — incluindo no <strong style="color:#E8C255;">ICEA</strong> e na <strong style="color:#E8C255;">Câmara Municipal de SJC</strong> — e fui entrevistado pela <strong style="color:#E8C255;">TV Vanguarda (Globo), SBT, Band e TV Câmara</strong>. Não vendo sorte. Vendo método.</p>
+      <p class="eyebrow">O problema</p>
+      <h2 class="serif" style="margin:0; color:#122B23; font-weight:600; font-size:clamp(1.8rem,5vw,2.6rem); line-height:1.15;">Comprar à vista descapitaliza. Financiar sem estratégia custa caro.</h2>
+      <p style="margin:0; color:#1C1C1C; font-size:clamp(1.05rem,2.5vw,1.2rem); line-height:1.7; opacity:0.85;">A maioria das pessoas junta dinheiro durante anos para comprar um imóvel à vista — e coloca praticamente todo o patrimônio naquele bem. Fica sem dívida, mas também sem liquidez. E se aparecer uma oportunidade, uma emergência ou a necessidade de dinheiro? O imóvel continua lá. O dinheiro, não.</p>
+      <p style="margin:0; color:#1C1C1C; font-size:clamp(1.05rem,2.5vw,1.2rem); line-height:1.7; opacity:0.85;">A GB Patrimonial existe para resolver isso: olhar o seu cenário completo — renda, patrimônio, objetivos e momento de vida — e estruturar o caminho certo para adquirir imóveis e fazer o patrimônio trabalhar, usando o crédito como ferramenta, não como fim.</p>
+    </div>
+  </section>
+
+  <!-- 2. SOLUÇÕES -->
+  <section id="solucoes" data-comment-anchor="solutions" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; padding:72px 24px; display:flex; justify-content:center;" class="section-light">
+    <div style="max-width:1040px; width:100%; display:flex; flex-direction:column; gap:32px;">
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <p class="eyebrow">Soluções</p>
+        <h2 class="serif" style="margin:0; color:#122B23; font-weight:600; font-size:clamp(1.8rem,5vw,2.6rem); line-height:1.15;">Estratégia antes do produto</h2>
+        <p style="margin:0; color:#1C1C1C; font-size:1.05rem; line-height:1.6; opacity:0.8; max-width:640px;">Cada solução abaixo é uma ferramenta. O trabalho da GB é entender o seu cenário e combinar as ferramentas certas para o seu objetivo.</p>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; width:100%;">
+
+        <div class="solution-card">
+          <div style="line-height:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></div>
+          <h3 class="serif" style="margin:0; color:#122B23; font-weight:600; font-size:1.25rem;">Aquisição de imóveis</h3>
+          <p style="margin:0; color:#1C1C1C; font-size:0.95rem; opacity:0.8; line-height:1.6; flex:1;">Estratégias para adquirir imóveis e construir patrimônio, usando crédito planejado em vez de descapitalizar.</p>
+          <a href="{{ waHero1 }}" target="_blank" rel="noopener" style="color:#122B23; font-weight:700; font-size:0.92rem; text-decoration:none;">Quero adquirir um imóvel →</a>
+        </div>
+
+        <div class="solution-card">
+          <div style="line-height:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg></div>
+          <h3 class="serif" style="margin:0; color:#122B23; font-weight:600; font-size:1.25rem;">Crédito estratégico</h3>
+          <p style="margin:0; color:#1C1C1C; font-size:0.95rem; opacity:0.8; line-height:1.6; flex:1;">Consórcio inicial e cartas contempladas, escolhidos para o seu objetivo, o seu momento e o seu bolso.</p>
+          <a href="{{ waLeverage }}" target="_blank" rel="noopener" style="color:#122B23; font-weight:700; font-size:0.92rem; text-decoration:none;">Entender o crédito estratégico →</a>
+        </div>
+
+        <div class="solution-card">
+          <div style="line-height:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"></circle><path d="M10.8 11.7L20 2.5"></path><path d="M15 7.5l2 2"></path></svg></div>
+          <h3 class="serif" style="margin:0; color:#122B23; font-weight:600; font-size:1.25rem;">Home Equity</h3>
+          <p style="margin:0; color:#1C1C1C; font-size:0.95rem; opacity:0.8; line-height:1.6; flex:1;">Utilização estratégica do seu patrimônio imobiliário como garantia de crédito, com custo menor e prazo maior.</p>
+          <a href="{{ waHomeEquity }}" target="_blank" rel="noopener" style="color:#122B23; font-weight:700; font-size:0.92rem; text-decoration:none;">Avaliar meu imóvel como garantia →</a>
+        </div>
+
+        <div class="solution-card">
+          <div style="line-height:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg></div>
+          <h3 class="serif" style="margin:0; color:#122B23; font-weight:600; font-size:1.25rem;">Expansão patrimonial e capital</h3>
+          <p style="margin:0; color:#1C1C1C; font-size:0.95rem; opacity:0.8; line-height:1.6; flex:1;">Estruturação de recursos para oportunidades, projetos e o crescimento da sua empresa.</p>
+          <a href="{{ waAnalysis }}" target="_blank" rel="noopener" style="color:#122B23; font-weight:700; font-size:0.92rem; text-decoration:none;">Estruturar minha expansão →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. ESTRATÉGIA PATRIMONIAL -->
+  <section id="estrategia" data-comment-anchor="leverage" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; padding:72px 24px; display:flex; justify-content:center;" class="section-green">
+    <div style="max-width:960px; width:100%; display:flex; flex-wrap:wrap; gap:40px; align-items:center;">
+      <div class="photo-placeholder" style="flex:1 1 300px; aspect-ratio:4/3; padding:0; overflow:hidden;">
+        <img src="./foto-escritorio.jpg" alt="Guilherme Bittencourt no escritório, em reunião por vídeo" style="width:100%; height:100%; object-fit:cover;">
+      </div>
+      <div style="flex:1 1 300px; display:flex; flex-direction:column; gap:20px;">
+        <p class="eyebrow">Estratégia patrimonial</p>
+        <h2 class="serif" style="margin:0; color:#F5F0E8; font-weight:600; font-size:clamp(1.8rem,5vw,2.6rem); line-height:1.15;">Construa patrimônio com o dinheiro dos outros</h2>
+        <p style="margin:0; color:#F5F0E8; font-size:1.1rem; line-height:1.65; opacity:0.92;">Enquanto a maioria espera juntar dinheiro pra comprar à vista — e se descapitaliza — quem entende usa crédito planejado pra adquirir imóveis, gerar renda e repetir o ciclo. É o que ricos fazem há décadas. Agora está acessível.</p>
+        <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px;">
+          <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#C9A84C; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Liquidez: patrimônio não é só o que você possui — é também a liberdade que ele te dá</span></li>
+          <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#C9A84C; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Alavancagem: usar crédito planejado para adquirir mais, sem comprometer toda a sua reserva</span></li>
+          <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#C9A84C; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Sem financiamento bancário e sem juros abusivos</span></li>
+          <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#C9A84C; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Parceria com imobiliárias — compra, venda e locação</span></li>
+          <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#C9A84C; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Financiamento tradicional quando faz sentido pro seu caso</span></li>
+        </ul>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:16px; margin-top:8px;">
+          <a href="{{ waLeverage }}" target="_blank" rel="noopener" class="btn-gold">Quero entender como funciona →</a>
+        </div>
+        <a href="{{ ebookLink }}" target="_blank" rel="noopener" class="ebook-badge">E-book gratuito disponível ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SOBRE GUILHERME -->
+  <section id="sobre" data-comment-anchor="about" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; background:linear-gradient(160deg,#1C1C1C 0%,#122B23 100%); padding:72px 24px; display:flex; justify-content:center; border-top:1px solid rgba(201,168,76,0.12);">
+    <div style="max-width:760px; width:100%; display:flex; flex-direction:column; gap:20px; align-items:flex-start;">
+      <div class="gold-divider"></div>
+      <p class="eyebrow">Quem está por trás</p>
+      <p style="margin:0; color:#F5F0E8; font-size:clamp(1.05rem,2.5vw,1.2rem); line-height:1.7; opacity:0.92;">Meu nome é <strong style="color:#E8C255;">Guilherme Bittencourt</strong>. Sou estrategista de crédito e alavancagem patrimonial. Há mais de 5 anos ajudo pessoas e empresas a estruturarem crédito e patrimônio — analisando o cenário de cada um antes de indicar qualquer solução.</p>
+      <p style="margin:0; color:#F5F0E8; font-size:clamp(1.05rem,2.5vw,1.2rem); line-height:1.7; opacity:0.85;">Já tenho mais de <strong style="color:#E8C255;">1.900 clientes em 20 países</strong>. Já palestrei em diversos lugares — incluindo no <strong style="color:#E8C255;">ICEA</strong> e na <strong style="color:#E8C255;">Câmara Municipal de SJC</strong> — e fui entrevistado pela <strong style="color:#E8C255;">TV Vanguarda (Globo), SBT, Band e TV Câmara</strong>. Não vendo sorte. Vendo método.</p>
       <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:4px;">
-        <span style="background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); color:#E8C255; font-size:0.82rem; font-weight:600; padding:6px 14px; border-radius:999px;">Estrategista Financeiro</span>
-        <span style="background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); color:#E8C255; font-size:0.82rem; font-weight:600; padding:6px 14px; border-radius:999px;">Desenvolvedor de Sistemas</span>
-        <span style="background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); color:#E8C255; font-size:0.82rem; font-weight:600; padding:6px 14px; border-radius:999px;">Selecionado Nexus/PIT Batch #28</span>
+        <span style="background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); color:#E8C255; font-size:0.82rem; font-weight:600; padding:6px 14px; border-radius:999px;">Estrategista de Crédito e Alavancagem Patrimonial</span>
+        <span style="background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); color:#E8C255; font-size:0.82rem; font-weight:600; padding:6px 14px; border-radius:999px;">1.900+ clientes · 20 países</span>
+        <span style="background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); color:#E8C255; font-size:0.82rem; font-weight:600; padding:6px 14px; border-radius:999px;">Palestrante no ICEA · Câmara Municipal de SJC</span>
         <span style="background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); color:#E8C255; font-size:0.82rem; font-weight:600; padding:6px 14px; border-radius:999px;">TV Vanguarda · SBT · Band · TV Câmara</span>
       </div>
     </div>
   </section>
 
-  <section data-comment-anchor="leverage" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; padding:72px 24px; display:flex; justify-content:center;" class="section-green">
-    <div style="max-width:640px; display:flex; flex-direction:column; gap:20px;">
-      <h2 style="margin:0; color:#C9A84C; font-weight:800; font-size:clamp(1.8rem,5vw,2.6rem); line-height:1.15;">Construa patrimônio com o dinheiro dos outros</h2>
-      <p style="margin:0; color:#F5F0E8; font-size:1.1rem; line-height:1.65; opacity:0.92;">Enquanto a maioria espera juntar dinheiro pra comprar à vista — e se descapitaliza — quem entende usa crédito planejado pra adquirir imóveis, gerar renda e repetir o ciclo. É o que ricos fazem há décadas. Agora está acessível.</p>
-      <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px;">
-        <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#C9A84C; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Sem financiamento bancário e sem juros abusivos</span></li>
-        <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#C9A84C; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Parceria com imobiliárias — compra, venda e locação</span></li>
-        <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#C9A84C; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Financiamento tradicional quando faz sentido pro seu caso</span></li>
-      </ul>
-      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:16px; margin-top:8px;">
-        <a href="{{ waLeverage }}" target="_blank" rel="noopener" class="btn-gold">Quero entender como funciona →</a>
-      </div>
-      <a href="{{ ebookLink }}" target="_blank" rel="noopener" class="ebook-badge">E-book gratuito disponível 👇</a>
-    </div>
-  </section>
-
-  <section data-comment-anchor="systems" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; background:#0D0D0D; padding:72px 24px; display:flex; justify-content:center;">
-    <div style="max-width:960px; width:100%; display:flex; flex-wrap:wrap; gap:40px; align-items:center;">
-      <div class="photo-placeholder" style="flex:1 1 300px; aspect-ratio:4/3; padding:0; overflow:hidden;">
-        <img src="./foto-caderno.jpg" alt="Guilherme Bittencourt escrevendo, setup de trabalho" style="width:100%; height:100%; object-fit:cover;">
-      </div>
-      <div style="flex:1 1 300px; display:flex; flex-direction:column; gap:20px;">
-        <h2 style="margin:0; background:linear-gradient(135deg,#F5D675 0%,#C9A84C 60%,#A07830 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; font-weight:800; font-size:clamp(1.8rem,5vw,2.6rem); line-height:1.15;">Seu negócio precisa de sistema, não de mais esforço</h2>
-        <p style="margin:0; color:#F5F0E8; font-size:1.1rem; line-height:1.65; opacity:0.92;">Desenvolvo sistemas e sites sob medida para pequenas e médias empresas — do diagnóstico à entrega. Automação, gestão e tecnologia que resolve dor real, sem depender de grandes agências.</p>
-        <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px;">
-          <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#E8C255; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Sites e sistemas personalizados para PME</span></li>
-          <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#E8C255; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Automação de processos com IA</span></li>
-          <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#E8C255; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Entrega rápida e suporte direto — sem intermediários</span></li>
-        </ul>
-        <a href="{{ waSystems }}" target="_blank" rel="noopener" class="btn-gold" style="align-self:flex-start;">Quero um sistema para minha empresa →</a>
-      </div>
-    </div>
-  </section>
-
-  <section data-comment-anchor="products" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; background:#1A2E28; padding:72px 24px; display:flex; justify-content:center;">
+  <!-- 5. CONTEÚDOS E FERRAMENTAS -->
+  <section id="conteudos" data-comment-anchor="products" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; background:#1E3D31; padding:72px 24px; display:flex; justify-content:center;">
     <div style="max-width:1040px; width:100%; display:flex; flex-direction:column; gap:32px; align-items:center;">
-      <h3 style="margin:0; color:#C9A84C; font-weight:700; font-size:0.95rem; letter-spacing:0.12em; text-transform:uppercase;">Conteúdo e ferramentas</h3>
+      <div style="display:flex; flex-direction:column; gap:12px; align-items:center; text-align:center;">
+        <p class="eyebrow">Conteúdo e ferramentas</p>
+        <h2 class="serif" style="margin:0; color:#F5F0E8; font-weight:600; font-size:clamp(1.8rem,5vw,2.6rem); line-height:1.15;">Aprenda antes de decidir</h2>
+        <p style="margin:0; color:#F5F0E8; font-size:1.05rem; opacity:0.85; max-width:560px;">Materiais educativos e ferramentas gratuitas para você entender o jogo patrimonial antes de entrar nele.</p>
+      </div>
       <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; width:100%;">
 
         <div class="product-card">
-          <div style="font-size:1.4rem;">📥</div>
+          <div style="line-height:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8C255" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></div>
           <h4 style="margin:0; color:#E8C255; font-weight:700; font-size:1.05rem;">E-book Gratuito</h4>
           <p style="margin:0; color:#F5F0E8; font-size:0.92rem; opacity:0.85; line-height:1.5; flex:1;">Como construir uma carteira de imóveis começando com pouco</p>
           <a href="{{ ebookLink }}" target="_blank" rel="noopener" class="btn-gold" style="justify-content:center; font-size:0.9rem; padding:10px 16px;">Baixar grátis</a>
         </div>
 
         <div class="product-card">
-          <div style="font-size:1.4rem;">🔍</div>
+          <div style="line-height:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8C255" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></div>
           <h4 style="margin:0; color:#E8C255; font-weight:700; font-size:1.05rem;">A Caixa Preta</h4>
           <p style="margin:0; color:#F5F0E8; font-size:0.92rem; opacity:0.85; line-height:1.5; flex:1;">Diagnóstico financeiro e tributário para donos de empresa</p>
           <a href="https://caixa-p.vercel.app/" target="_blank" rel="noopener" class="btn-gold" style="justify-content:center; font-size:0.9rem; padding:10px 16px;">Acessar</a>
         </div>
 
         <div class="product-card">
-          <div style="font-size:1.4rem;">📊</div>
+          <div style="line-height:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8C255" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"></line><line x1="18" y1="20" x2="18" y2="4"></line><line x1="6" y1="20" x2="6" y2="16"></line></svg></div>
           <h4 style="margin:0; color:#E8C255; font-weight:700; font-size:1.05rem;">ComparaInvest</h4>
           <p style="margin:0; color:#F5F0E8; font-size:0.92rem; opacity:0.85; line-height:1.5; flex:1;">Compare ações, FIIs e renda fixa da B3</p>
           <a href="https://comparainvest.vercel.app/" target="_blank" rel="noopener" class="btn-gold" style="justify-content:center; font-size:0.9rem; padding:10px 16px;">Acessar grátis</a>
         </div>
 
         <div class="product-card">
-          <div style="font-size:1.4rem;">🎓</div>
+          <div style="line-height:0;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E8C255" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg></div>
           <h4 style="margin:0; color:#E8C255; font-weight:700; font-size:1.05rem;">GB Grana no Bolso</h4>
           <p style="margin:0; color:#F5F0E8; font-size:0.92rem; opacity:0.85; line-height:1.5; flex:1;">5 vídeos para fazer sobrar dinheiro no próximo mês</p>
           <a href="https://go.hotmart.com/S99287616A" target="_blank" rel="noopener" class="btn-gold" style="justify-content:center; font-size:0.9rem; padding:10px 16px;">Ver curso</a>
@@ -249,40 +341,56 @@
     </div>
   </section>
 
-  <section data-comment-anchor="social-proof" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; background:#0D0D0D; padding:72px 24px; display:flex; justify-content:center; border-top:1px solid rgba(201,168,76,0.1);">
+  <!-- PROVA -->
+  <section data-comment-anchor="social-proof" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; background:#122B23; padding:72px 24px; display:flex; justify-content:center; border-top:1px solid rgba(201,168,76,0.1);">
     <div style="max-width:760px; width:100%; display:flex; flex-direction:column; align-items:center; gap:32px; text-align:center;">
-      <div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:center; width:100%;">
-        <div class="photo-placeholder" style="width:min(260px,45vw); aspect-ratio:4/3; padding:0; overflow:hidden;">
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; width:100%;">
+        <div class="photo-placeholder" style="aspect-ratio:4/3; padding:0; overflow:hidden;">
+          <img src="./foto-tv-sbt.jpg" alt="Guilherme Bittencourt em entrevista ao SBT" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+        <div class="photo-placeholder" style="aspect-ratio:4/3; padding:0; overflow:hidden;">
+          <img src="./foto-icea-palestra.jpg" alt="Guilherme Bittencourt palestrando no ICEA" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+        <div class="photo-placeholder" style="aspect-ratio:4/3; padding:0; overflow:hidden;">
+          <img src="./foto-workshop.jpg" alt="Workshop de investimentos e alavancagem patrimonial com Guilherme Bittencourt" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+        <div class="photo-placeholder" style="aspect-ratio:4/3; padding:0; overflow:hidden;">
           <img src="./foto-palestra.png" alt="Guilherme Bittencourt palestrando, gesticulando com plateia à frente" style="width:100%; height:100%; object-fit:cover;">
         </div>
-        <div class="photo-placeholder" style="width:min(260px,45vw); aspect-ratio:4/3; padding:0; overflow:hidden;">
+        <div class="photo-placeholder" style="aspect-ratio:4/3; padding:0; overflow:hidden;">
           <img src="./foto-entrevista.jpg" alt="Guilherme Bittencourt entrevistado na TV" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+        <div class="photo-placeholder" style="aspect-ratio:4/3; padding:0; overflow:hidden;">
+          <img src="./foto-camara.jpg" alt="Guilherme Bittencourt em palestra na Câmara Municipal" style="width:100%; height:100%; object-fit:cover;">
         </div>
       </div>
       <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:40px;">
-        <div style="display:flex; flex-direction:column; gap:4px;"><span class="stat-number">1.800+</span><span style="font-size:0.82rem; letter-spacing:0.08em; opacity:0.65; color:#F5F0E8;">clientes</span></div>
+        <div style="display:flex; flex-direction:column; gap:4px;"><span class="stat-number">1.900+</span><span style="font-size:0.82rem; letter-spacing:0.08em; opacity:0.65; color:#F5F0E8;">clientes</span></div>
         <div style="display:flex; flex-direction:column; gap:4px;"><span class="stat-number">20</span><span style="font-size:0.82rem; letter-spacing:0.08em; opacity:0.65; color:#F5F0E8;">países</span></div>
         <div style="display:flex; flex-direction:column; gap:4px;"><span class="stat-number">5+</span><span style="font-size:0.82rem; letter-spacing:0.08em; opacity:0.65; color:#F5F0E8;">anos</span></div>
       </div>
-      <p style="margin:0; font-size:0.9rem; opacity:0.6; color:#F5F0E8;">Palestrante no ICEA · Câmara Municipal de SJC · e outros · TV Vanguarda (Globo), SBT, Band e TV Câmara · Selecionado Nexus/PIT Batch #28</p>
+      <p style="margin:0; font-size:0.9rem; opacity:0.6; color:#F5F0E8;">Palestrante no ICEA · Câmara Municipal de SJC · e outros · TV Vanguarda (Globo), SBT, Band e TV Câmara</p>
       <div style="display:flex; flex-wrap:wrap; gap:14px; justify-content:center;">
-        <a href="https://instagram.com/guilhermebitts" target="_blank" rel="noopener" class="btn-outline" style="font-size:0.85rem; padding:9px 18px;">📷 Instagram</a>
+        <a href="https://instagram.com/guilhermebitts" target="_blank" rel="noopener" class="btn-outline" style="font-size:0.85rem; padding:9px 18px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px; margin-right:6px;"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>Instagram</a>
         <a href="https://youtube.com/@guilhermebitts" target="_blank" rel="noopener" class="btn-outline" style="font-size:0.85rem; padding:9px 18px;">▶ YouTube</a>
-        <a href="{{ waFloat }}" target="_blank" rel="noopener" class="btn-outline" style="font-size:0.85rem; padding:9px 18px;">💬 WhatsApp</a>
+        <a href="{{ waFloat }}" target="_blank" rel="noopener" class="btn-outline" style="font-size:0.85rem; padding:9px 18px;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px; margin-right:6px;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>WhatsApp</a>
       </div>
     </div>
   </section>
 
-  <section data-comment-anchor="final-cta" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; padding:80px 24px; display:flex; justify-content:center; text-align:center;" class="section-green">
-    <div style="max-width:600px; display:flex; flex-direction:column; align-items:center; gap:20px;">
-      <h2 style="margin:0; background:linear-gradient(135deg,#F5D675 0%,#C9A84C 50%,#A07830 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; font-weight:800; font-size:clamp(2rem,6vw,3rem); line-height:1.1;">Pronto para construir com estratégia?</h2>
-      <p style="margin:0; font-size:1.1rem; opacity:0.92; color:#F5F0E8;">Me chama no WhatsApp. Um papo sem compromisso, mas que pode mudar sua vida e seus resultados.</p>
-      <a href="{{ waFinal }}" target="_blank" rel="noopener" class="btn-gold" style="font-size:1.1rem; padding:18px 36px; margin-top:8px;">💬 Falar agora</a>
+  <!-- 6. CONVERSÃO -->
+  <section data-comment-anchor="final-cta" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; padding:0; position:relative; overflow:hidden;" class="section-green">
+    <div style="position:absolute; inset:-24px; background:url(./foto-icea-palestra.jpg) center/cover no-repeat; filter:blur(18px) brightness(0.3) saturate(0.9);"></div>
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(18,43,35,0.6) 0%, rgba(18,43,35,0.35) 50%, rgba(18,43,35,0.85) 100%);"></div>
+    <div style="position:relative; z-index:1; max-width:600px; margin:0 auto; padding:80px 24px; display:flex; flex-direction:column; align-items:center; gap:20px;">
+      <h2 class="serif" style="margin:0; background:linear-gradient(135deg,#F5D675 0%,#C9A84C 50%,#A07830 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; font-weight:600; font-size:clamp(2rem,6vw,3rem); line-height:1.1;">Pronto para construir com estratégia?</h2>
+      <p style="margin:0; font-size:1.1rem; opacity:0.92; color:#F5F0E8;">Me chama no WhatsApp para uma análise inicial. Um papo sem compromisso, mas que pode mudar sua vida e seus resultados.</p>
+      <a href="{{ waFinal }}" target="_blank" rel="noopener" class="btn-gold" style="font-size:1.1rem; padding:18px 36px; margin-top:8px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#122B23" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px; margin-right:8px;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>Falar agora</a>
     </div>
   </section>
 
-  <footer data-comment-anchor="footer" style="background:#0D0D0D; padding:28px 24px; text-align:center; border-top:1px solid rgba(201,168,76,0.15);">
-    <p style="margin:0; font-size:0.8rem; opacity:0.55;">© 2026 Guilherme Bittencourt · @guilhermebitts</p>
+  <footer data-comment-anchor="footer" style="background:#0C1F19; padding:28px 24px; text-align:center; border-top:1px solid rgba(201,168,76,0.15);">
+    <p style="margin:0; font-size:0.8rem; opacity:0.55;">© 2026 GB Patrimonial · Guilherme Bittencourt · @guilhermebitts</p>
   </footer>
 
 </div>
@@ -312,10 +420,10 @@ class Component extends DCLogic {
     const waConsorcio = (text) => `https://wa.me/${consorcioNumber}?text=${encodeURIComponent(text)}`;
     return {
       waFloat: wa('Olá, vim pelo seu site e quero saber mais'),
+      waAnalysis: wa('Olá, vim pelo site e quero uma análise inicial'),
       waHero1: waConsorcio('Olá, vim pelo Guilherme e quero saber sobre investir em imóvel'),
-      waHero2: wa('Olá, preciso de um sistema ou site para minha empresa'),
       waLeverage: waConsorcio('Olá, vim pelo Guilherme e quero entender como funciona a alavancagem patrimonial'),
-      waSystems: wa('Olá, preciso de um sistema ou site para minha empresa — vim pelo site'),
+      waHomeEquity: waConsorcio('Olá, vim pelo site e quero avaliar meu imóvel como garantia para Home Equity'),
       waFinal: wa('Olá, vim pelo seu site e quero saber mais'),
       ebookLink: ebook,
     };
