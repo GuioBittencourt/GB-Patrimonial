@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="./favicon.ico">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; background: #0D0D0D; font-family: 'Montserrat', sans-serif; }
+    * { box-sizing: border-box; }
+    a { color: #E8C255; }
+    a:hover { color: #FFE599; }
+
+    /* Dourado metálico — gradiente real */
+    .btn-gold {
+      background: linear-gradient(135deg, #F5D675 0%, #C9A84C 40%, #A07830 70%, #C9A84C 100%);
+      color: #0D0D0D;
+      font-weight: 800;
+      text-decoration: none;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 16px 28px;
+      font-size: 1rem;
+      letter-spacing: 0.01em;
+      box-shadow: 0 4px 20px rgba(201,168,76,0.35), 0 1px 0 rgba(255,255,255,0.15) inset;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.12);
+      box-shadow: 0 8px 32px rgba(201,168,76,0.5), 0 1px 0 rgba(255,255,255,0.2) inset;
+    }
+
+    /* Botão outline metálico */
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #E8C255;
+      color: #E8C255;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 26px;
+      font-size: 1rem;
+      white-space: nowrap;
+      transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 0 12px rgba(201,168,76,0.15);
+    }
+    .btn-outline:hover {
+      background: linear-gradient(135deg, #F5D675 0%, #C9A84C 50%, #A07830 100%);
+      color: #0D0D0D;
+      box-shadow: 0 4px 24px rgba(201,168,76,0.4);
+    }
+
+    /* Card de produto com brilho */
+    .product-card {
+      background: linear-gradient(160deg, #161616 0%, #0D0D0D 100%);
+      border: 1px solid rgba(232,194,85,0.4);
+      border-radius: 14px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 2px 24px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.03) inset;
+      transition: box-shadow 0.2s ease, transform 0.2s ease;
+    }
+    .product-card:hover {
+      box-shadow: 0 4px 40px rgba(201,168,76,0.2), 0 0 0 1px rgba(255,255,255,0.05) inset;
+      transform: translateY(-2px);
+    }
+
+    /* Seção verde com profundidade */
+    .section-green {
+      background: linear-gradient(160deg, #2D4A3E 0%, #1A2E28 60%, #0F1F1A 100%);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), inset 0 -1px 0 rgba(0,0,0,0.3);
+    }
+
+    /* Números de destaque metálicos */
+    .stat-number {
+      background: linear-gradient(135deg, #F5D675 0%, #C9A84C 50%, #A07830 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      font-weight: 800;
+      font-size: clamp(1.8rem,5vw,2.5rem);
+    }
+
+    /* Placeholder de foto */
+    .photo-placeholder {
+      border: 1px solid rgba(232,194,85,0.35);
+      border-radius: 12px;
+      background: linear-gradient(135deg, #1A2E28 0%, #0D0D0D 100%);
+      box-shadow: 0 4px 32px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.03) inset;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    /* Badge do ebook */
+    .ebook-badge {
+      display: inline-flex;
+      align-self: flex-start;
+      align-items: center;
+      gap: 6px;
+      background: rgba(201,168,76,0.1);
+      border: 1px solid rgba(201,168,76,0.4);
+      color: #E8C255;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      text-decoration: none;
+      box-shadow: 0 0 12px rgba(201,168,76,0.1);
+      transition: box-shadow 0.2s ease, background 0.2s ease;
+    }
+    .ebook-badge:hover {
+      background: rgba(201,168,76,0.18);
+      box-shadow: 0 0 20px rgba(201,168,76,0.2);
+    }
+
+    /* Separador dourado sutil */
+    .gold-divider {
+      width: 48px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #C9A84C, transparent);
+      margin: 4px 0;
+    }
+  </style>
+</helmet>
+
+<div style="background:#0D0D0D; color:#F5F0E8; width:100%; overflow-x:hidden;">
+
+  <a href="{{ waFloat }}" target="_blank" rel="noopener" data-comment-anchor="floating-whatsapp"
+     style="position:fixed; bottom:20px; right:20px; z-index:999; display:flex; align-items:center; gap:8px; background:#C9A84C; color:#0D0D0D; font-weight:700; font-size:0.95rem; padding:14px 22px; border-radius:999px; text-decoration:none; box-shadow:0 10px 30px rgba(0,0,0,0.5); transition:transform 0.2s ease, filter 0.2s ease;"
+     style-hover="transform:translateY(-2px) scale(1.03); filter:brightness(1.08);">
+    <span style="font-size:1.2rem; line-height:1;">💬</span>
+    <span>Falar agora</span>
+  </a>
+
+  <section data-comment-anchor="hero" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; padding:64px 24px 56px; max-width:960px; margin:0 auto; display:flex; flex-direction:column; align-items:center; text-align:center; gap:24px;">
+    <div style="width:min(200px,55vw); aspect-ratio:1/1; border-radius:50%; overflow:hidden; border:2px solid #C9A84C; box-shadow: 0 0 32px rgba(201,168,76,0.3), 0 0 64px rgba(201,168,76,0.1); background:linear-gradient(135deg,#1A2E28,#0D0D0D); display:flex; align-items:center; justify-content:center;">
+      <img src="./foto-perfil.jpeg" alt="Guilherme Bittencourt" style="width:100%; height:100%; object-fit:cover;">
+    </div>
+    <h1 style="margin:0; background:linear-gradient(135deg,#F5D675 0%,#C9A84C 50%,#A07830 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; font-weight:800; font-size:clamp(2.4rem,8vw,4.2rem); line-height:1.05; letter-spacing:-0.02em;">Estratégia, não sorte.</h1>
+    <p style="margin:0; color:#F5F0E8; font-size:clamp(1.05rem,3vw,1.3rem); opacity:0.9; max-width:560px;">Do controle financeiro à construção de patrimônio real — pra você e pra sua empresa.</p>
+    <div style="display:flex; flex-wrap:wrap; gap:16px; justify-content:center; width:100%; margin-top:8px;">
+      <a href="{{ waHero1 }}" target="_blank" rel="noopener" class="btn-gold">Quero investir em imóvel →</a>
+      <a href="{{ waHero2 }}" target="_blank" rel="noopener" class="btn-outline">Preciso de sistema pra minha empresa →</a>
+    </div>
+  </section>
+
+  <!-- SEÇÃO SOBRE MIM -->
+  <section data-comment-anchor="about" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; background:linear-gradient(160deg,#111 0%,#0D0D0D 100%); padding:64px 24px; display:flex; justify-content:center; border-top:1px solid rgba(201,168,76,0.12);">
+    <div style="max-width:760px; width:100%; display:flex; flex-direction:column; gap:20px; align-items:flex-start;">
+      <div class="gold-divider"></div>
+      <h2 style="margin:0; color:#F5F0E8; font-weight:700; font-size:clamp(1.1rem,3vw,1.3rem); letter-spacing:0.04em; text-transform:uppercase; opacity:0.6;">Quem está por trás</h2>
+      <p style="margin:0; color:#F5F0E8; font-size:clamp(1.05rem,2.5vw,1.2rem); line-height:1.7; opacity:0.92;">Meu nome é <strong style="color:#E8C255;">Guilherme Bittencourt</strong>. Sou estrategista financeiro e desenvolvedor de sistemas — construí três aplicativos do zero sem formação técnica formal, selecionado para o programa <strong style="color:#E8C255;">Nexus/PIT de Inovação Tecnológica de SJC</strong>, e há mais de 5 anos ajudo pessoas e empresas a organizarem e multiplicarem seu patrimônio.</p>
+      <p style="margin:0; color:#F5F0E8; font-size:clamp(1.05rem,2.5vw,1.2rem); line-height:1.7; opacity:0.85;">Já tenho mais de <strong style="color:#E8C255;">1.800 clientes em 20 países</strong>. Já palestrei em diversos lugares — incluindo no <strong style="color:#E8C255;">ICEA</strong> e na <strong style="color:#E8C255;">Câmara Municipal de SJC</strong> — e fui entrevistado pela <strong style="color:#E8C255;">TV Vanguarda (Globo), SBT, Band e TV Câmara</strong>. Não vendo sorte. Vendo método.</p>
+      <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:4px;">
+        <span style="background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); color:#E8C255; font-size:0.82rem; font-weight:600; padding:6px 14px; border-radius:999px;">Estrategista Financeiro</span>
+        <span style="background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); color:#E8C255; font-size:0.82rem; font-weight:600; padding:6px 14px; border-radius:999px;">Desenvolvedor de Sistemas</span>
+        <span style="background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); color:#E8C255; font-size:0.82rem; font-weight:600; padding:6px 14px; border-radius:999px;">Selecionado Nexus/PIT Batch #28</span>
+        <span style="background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.3); color:#E8C255; font-size:0.82rem; font-weight:600; padding:6px 14px; border-radius:999px;">TV Vanguarda · SBT · Band · TV Câmara</span>
+      </div>
+    </div>
+  </section>
+
+  <section data-comment-anchor="leverage" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; padding:72px 24px; display:flex; justify-content:center;" class="section-green">
+    <div style="max-width:640px; display:flex; flex-direction:column; gap:20px;">
+      <h2 style="margin:0; color:#C9A84C; font-weight:800; font-size:clamp(1.8rem,5vw,2.6rem); line-height:1.15;">Construa patrimônio com o dinheiro dos outros</h2>
+      <p style="margin:0; color:#F5F0E8; font-size:1.1rem; line-height:1.65; opacity:0.92;">Enquanto a maioria espera juntar dinheiro pra comprar à vista — e se descapitaliza — quem entende usa crédito planejado pra adquirir imóveis, gerar renda e repetir o ciclo. É o que ricos fazem há décadas. Agora está acessível.</p>
+      <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px;">
+        <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#C9A84C; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Sem financiamento bancário e sem juros abusivos</span></li>
+        <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#C9A84C; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Parceria com imobiliárias — compra, venda e locação</span></li>
+        <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#C9A84C; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Financiamento tradicional quando faz sentido pro seu caso</span></li>
+      </ul>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:16px; margin-top:8px;">
+        <a href="{{ waLeverage }}" target="_blank" rel="noopener" class="btn-gold">Quero entender como funciona →</a>
+      </div>
+      <a href="{{ ebookLink }}" target="_blank" rel="noopener" class="ebook-badge">E-book gratuito disponível 👇</a>
+    </div>
+  </section>
+
+  <section data-comment-anchor="systems" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; background:#0D0D0D; padding:72px 24px; display:flex; justify-content:center;">
+    <div style="max-width:960px; width:100%; display:flex; flex-wrap:wrap; gap:40px; align-items:center;">
+      <div class="photo-placeholder" style="flex:1 1 300px; aspect-ratio:4/3; padding:0; overflow:hidden;">
+        <img src="./foto-caderno.jpg" alt="Guilherme Bittencourt escrevendo, setup de trabalho" style="width:100%; height:100%; object-fit:cover;">
+      </div>
+      <div style="flex:1 1 300px; display:flex; flex-direction:column; gap:20px;">
+        <h2 style="margin:0; background:linear-gradient(135deg,#F5D675 0%,#C9A84C 60%,#A07830 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; font-weight:800; font-size:clamp(1.8rem,5vw,2.6rem); line-height:1.15;">Seu negócio precisa de sistema, não de mais esforço</h2>
+        <p style="margin:0; color:#F5F0E8; font-size:1.1rem; line-height:1.65; opacity:0.92;">Desenvolvo sistemas e sites sob medida para pequenas e médias empresas — do diagnóstico à entrega. Automação, gestão e tecnologia que resolve dor real, sem depender de grandes agências.</p>
+        <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px;">
+          <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#E8C255; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Sites e sistemas personalizados para PME</span></li>
+          <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#E8C255; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Automação de processos com IA</span></li>
+          <li style="display:flex; gap:12px; align-items:flex-start;"><span style="color:#E8C255; font-size:1.1rem; line-height:1.5;">✦</span><span style="font-size:1.02rem; line-height:1.5;">Entrega rápida e suporte direto — sem intermediários</span></li>
+        </ul>
+        <a href="{{ waSystems }}" target="_blank" rel="noopener" class="btn-gold" style="align-self:flex-start;">Quero um sistema para minha empresa →</a>
+      </div>
+    </div>
+  </section>
+
+  <section data-comment-anchor="products" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; background:#1A2E28; padding:72px 24px; display:flex; justify-content:center;">
+    <div style="max-width:1040px; width:100%; display:flex; flex-direction:column; gap:32px; align-items:center;">
+      <h3 style="margin:0; color:#C9A84C; font-weight:700; font-size:0.95rem; letter-spacing:0.12em; text-transform:uppercase;">Conteúdo e ferramentas</h3>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; width:100%;">
+
+        <div class="product-card">
+          <div style="font-size:1.4rem;">📥</div>
+          <h4 style="margin:0; color:#E8C255; font-weight:700; font-size:1.05rem;">E-book Gratuito</h4>
+          <p style="margin:0; color:#F5F0E8; font-size:0.92rem; opacity:0.85; line-height:1.5; flex:1;">Como construir uma carteira de imóveis começando com pouco</p>
+          <a href="{{ ebookLink }}" target="_blank" rel="noopener" class="btn-gold" style="justify-content:center; font-size:0.9rem; padding:10px 16px;">Baixar grátis</a>
+        </div>
+
+        <div class="product-card">
+          <div style="font-size:1.4rem;">🔍</div>
+          <h4 style="margin:0; color:#E8C255; font-weight:700; font-size:1.05rem;">A Caixa Preta</h4>
+          <p style="margin:0; color:#F5F0E8; font-size:0.92rem; opacity:0.85; line-height:1.5; flex:1;">Diagnóstico financeiro e tributário para donos de empresa</p>
+          <a href="https://caixa-p.vercel.app/" target="_blank" rel="noopener" class="btn-gold" style="justify-content:center; font-size:0.9rem; padding:10px 16px;">Acessar</a>
+        </div>
+
+        <div class="product-card">
+          <div style="font-size:1.4rem;">📊</div>
+          <h4 style="margin:0; color:#E8C255; font-weight:700; font-size:1.05rem;">ComparaInvest</h4>
+          <p style="margin:0; color:#F5F0E8; font-size:0.92rem; opacity:0.85; line-height:1.5; flex:1;">Compare ações, FIIs e renda fixa da B3</p>
+          <a href="https://comparainvest.vercel.app/" target="_blank" rel="noopener" class="btn-gold" style="justify-content:center; font-size:0.9rem; padding:10px 16px;">Acessar grátis</a>
+        </div>
+
+        <div class="product-card">
+          <div style="font-size:1.4rem;">🎓</div>
+          <h4 style="margin:0; color:#E8C255; font-weight:700; font-size:1.05rem;">GB Grana no Bolso</h4>
+          <p style="margin:0; color:#F5F0E8; font-size:0.92rem; opacity:0.85; line-height:1.5; flex:1;">5 vídeos para fazer sobrar dinheiro no próximo mês</p>
+          <a href="https://go.hotmart.com/S99287616A" target="_blank" rel="noopener" class="btn-gold" style="justify-content:center; font-size:0.9rem; padding:10px 16px;">Ver curso</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section data-comment-anchor="social-proof" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; background:#0D0D0D; padding:72px 24px; display:flex; justify-content:center; border-top:1px solid rgba(201,168,76,0.1);">
+    <div style="max-width:760px; width:100%; display:flex; flex-direction:column; align-items:center; gap:32px; text-align:center;">
+      <div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:center; width:100%;">
+        <div class="photo-placeholder" style="width:min(260px,45vw); aspect-ratio:4/3; padding:0; overflow:hidden;">
+          <img src="./foto-palestra.png" alt="Guilherme Bittencourt palestrando, gesticulando com plateia à frente" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+        <div class="photo-placeholder" style="width:min(260px,45vw); aspect-ratio:4/3; padding:0; overflow:hidden;">
+          <img src="./foto-entrevista.jpg" alt="Guilherme Bittencourt entrevistado na TV" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:40px;">
+        <div style="display:flex; flex-direction:column; gap:4px;"><span class="stat-number">1.800+</span><span style="font-size:0.82rem; letter-spacing:0.08em; opacity:0.65; color:#F5F0E8;">clientes</span></div>
+        <div style="display:flex; flex-direction:column; gap:4px;"><span class="stat-number">20</span><span style="font-size:0.82rem; letter-spacing:0.08em; opacity:0.65; color:#F5F0E8;">países</span></div>
+        <div style="display:flex; flex-direction:column; gap:4px;"><span class="stat-number">5+</span><span style="font-size:0.82rem; letter-spacing:0.08em; opacity:0.65; color:#F5F0E8;">anos</span></div>
+      </div>
+      <p style="margin:0; font-size:0.9rem; opacity:0.6; color:#F5F0E8;">Palestrante no ICEA · Câmara Municipal de SJC · e outros · TV Vanguarda (Globo), SBT, Band e TV Câmara · Selecionado Nexus/PIT Batch #28</p>
+      <div style="display:flex; flex-wrap:wrap; gap:14px; justify-content:center;">
+        <a href="https://instagram.com/guilhermebitts" target="_blank" rel="noopener" class="btn-outline" style="font-size:0.85rem; padding:9px 18px;">📷 Instagram</a>
+        <a href="https://youtube.com/@guilhermebitts" target="_blank" rel="noopener" class="btn-outline" style="font-size:0.85rem; padding:9px 18px;">▶ YouTube</a>
+        <a href="{{ waFloat }}" target="_blank" rel="noopener" class="btn-outline" style="font-size:0.85rem; padding:9px 18px;">💬 WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section data-comment-anchor="final-cta" data-reveal="true" style="opacity:0; transform:translateY(24px); transition:opacity 0.9s ease, transform 0.9s ease; padding:80px 24px; display:flex; justify-content:center; text-align:center;" class="section-green">
+    <div style="max-width:600px; display:flex; flex-direction:column; align-items:center; gap:20px;">
+      <h2 style="margin:0; background:linear-gradient(135deg,#F5D675 0%,#C9A84C 50%,#A07830 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; font-weight:800; font-size:clamp(2rem,6vw,3rem); line-height:1.1;">Pronto para construir com estratégia?</h2>
+      <p style="margin:0; font-size:1.1rem; opacity:0.92; color:#F5F0E8;">Me chama no WhatsApp. Um papo sem compromisso, mas que pode mudar sua vida e seus resultados.</p>
+      <a href="{{ waFinal }}" target="_blank" rel="noopener" class="btn-gold" style="font-size:1.1rem; padding:18px 36px; margin-top:8px;">💬 Falar agora</a>
+    </div>
+  </section>
+
+  <footer data-comment-anchor="footer" style="background:#0D0D0D; padding:28px 24px; text-align:center; border-top:1px solid rgba(201,168,76,0.15);">
+    <p style="margin:0; font-size:0.8rem; opacity:0.55;">© 2026 Guilherme Bittencourt · @guilhermebitts</p>
+  </footer>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:420,&quot;height&quot;:900},&quot;whatsappNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;5512991472589&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;consorcioNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;5512988911277&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;ebookLink&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://bit.ly/ebook-guiaimoveis&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  componentDidMount() {
+    const els = document.querySelectorAll('[data-reveal]');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    els.forEach((el) => io.observe(el));
+  }
+
+  renderVals() {
+    const number = this.props.whatsappNumber ?? '5512991472589';
+    const consorcioNumber = this.props.consorcioNumber ?? '5512988911277';
+    const ebook = this.props.ebookLink ?? 'https://bit.ly/ebook-guiaimoveis';
+    const wa = (text) => `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
+    const waConsorcio = (text) => `https://wa.me/${consorcioNumber}?text=${encodeURIComponent(text)}`;
+    return {
+      waFloat: wa('Olá, vim pelo seu site e quero saber mais'),
+      waHero1: waConsorcio('Olá, vim pelo Guilherme e quero saber sobre investir em imóvel'),
+      waHero2: wa('Olá, preciso de um sistema ou site para minha empresa'),
+      waLeverage: waConsorcio('Olá, vim pelo Guilherme e quero entender como funciona a alavancagem patrimonial'),
+      waSystems: wa('Olá, preciso de um sistema ou site para minha empresa — vim pelo site'),
+      waFinal: wa('Olá, vim pelo seu site e quero saber mais'),
+      ebookLink: ebook,
+    };
+  }
+}
+</script>
+</body>
+</html>
